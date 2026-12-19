@@ -143,3 +143,10 @@ SELECT (SELECT COUNT(*) FROM product) AS products,
 PROMPT Expected invoice totals in order: 139500, 56500, 12000, 154000, 4500, 6500.
 SELECT order_id,total_amount FROM invoice ORDER BY order_id;
 SELECT * FROM vw_low_stock ORDER BY warehouse_id,product_id;
+
+PROMPT Before the first new entry, expect PERSON_SEQ 9 and PRODUCT_SEQ 11.
+-- Reading metadata here does not consume an ID. These sequences use NOCACHE.
+SELECT sequence_name, last_number AS next_id
+FROM user_sequences
+WHERE sequence_name IN ('PERSON_SEQ','PRODUCT_SEQ','ORDER_SEQ','INVOICE_SEQ')
+ORDER BY sequence_name;
