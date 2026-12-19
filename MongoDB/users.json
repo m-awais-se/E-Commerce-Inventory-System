@@ -1,0 +1,192 @@
+[
+  {
+    "person_id": 1,
+    "first_name": "Ali",
+    "last_name": "Khan",
+    "email": "ali@example.com",
+    "date_of_birth": "1991-01-12",
+    "phones": [
+      "03001234561",
+      "03339876543"
+    ],
+    "roles": [
+      "customer",
+      "employee"
+    ],
+    "customer": {
+      "loyalty_points": 50,
+      "registered_on": "2025-01-01"
+    },
+    "addresses": [
+      {
+        "street": "Unit 1, Main Road",
+        "city": "Lahore",
+        "postal_code": "54000"
+      }
+    ],
+    "employee": {
+      "hire_date": "2024-01-01",
+      "salary": 65000,
+      "job_type": "Sales executive",
+      "supervisor_id": 7
+    },
+    "staff_discount_pct": 10
+  },
+  {
+    "person_id": 2,
+    "first_name": "Sara",
+    "last_name": "Malik",
+    "email": "sara@example.com",
+    "date_of_birth": "1992-02-12",
+    "phones": [
+      "03001234562"
+    ],
+    "roles": [
+      "customer"
+    ],
+    "customer": {
+      "loyalty_points": 100,
+      "registered_on": "2025-01-02"
+    },
+    "addresses": [
+      {
+        "street": "Unit 2, Main Road",
+        "city": "Islamabad",
+        "postal_code": "44000"
+      }
+    ]
+  },
+  {
+    "person_id": 3,
+    "first_name": "Zain",
+    "last_name": "Tariq",
+    "email": "zain@example.com",
+    "date_of_birth": "1993-03-12",
+    "phones": [
+      "03001234563"
+    ],
+    "roles": [
+      "customer"
+    ],
+    "customer": {
+      "loyalty_points": 150,
+      "registered_on": "2025-01-03"
+    },
+    "addresses": [
+      {
+        "street": "Unit 3, Main Road",
+        "city": "Lahore",
+        "postal_code": "54000"
+      }
+    ]
+  },
+  {
+    "person_id": 4,
+    "first_name": "Hina",
+    "last_name": "Noor",
+    "email": "hina@example.com",
+    "date_of_birth": "1994-04-12",
+    "phones": [
+      "03001234564"
+    ],
+    "roles": [
+      "customer"
+    ],
+    "customer": {
+      "loyalty_points": 200,
+      "registered_on": "2025-01-04"
+    },
+    "addresses": [
+      {
+        "street": "Unit 4, Main Road",
+        "city": "Islamabad",
+        "postal_code": "44000"
+      }
+    ]
+  },
+  {
+    "person_id": 5,
+    "first_name": "Bilal",
+    "last_name": "Shah",
+    "email": "bilal@example.com",
+    "date_of_birth": "1995-05-12",
+    "phones": [
+      "03001234565"
+    ],
+    "roles": [
+      "customer"
+    ],
+    "customer": {
+      "loyalty_points": 250,
+      "registered_on": "2025-01-05"
+    },
+    "addresses": [
+      {
+        "street": "Unit 5, Main Road",
+        "city": "Lahore",
+        "postal_code": "54000"
+      }
+    ]
+  },
+  {
+    "person_id": 6,
+    "first_name": "Ayesha",
+    "last_name": "Raza",
+    "email": "ayesha@example.com",
+    "date_of_birth": "1996-06-12",
+    "phones": [
+      "03001234566"
+    ],
+    "roles": [
+      "customer"
+    ],
+    "customer": {
+      "loyalty_points": 300,
+      "registered_on": "2025-01-06"
+    },
+    "addresses": [
+      {
+        "street": "Unit 6, Main Road",
+        "city": "Islamabad",
+        "postal_code": "44000"
+      }
+    ]
+  },
+  {
+    "person_id": 7,
+    "first_name": "Usman",
+    "last_name": "Ali",
+    "email": "usman@example.com",
+    "date_of_birth": "1997-07-12",
+    "phones": [
+      "03001234567"
+    ],
+    "roles": [
+      "employee"
+    ],
+    "employee": {
+      "hire_date": "2024-07-01",
+      "salary": 120000,
+      "job_type": "Manager"
+    }
+  },
+  {
+    "person_id": 8,
+    "first_name": "Maha",
+    "last_name": "Ahmed",
+    "email": "maha@example.com",
+    "date_of_birth": "1998-08-12",
+    "phones": [
+      "03001234568"
+    ],
+    "roles": [
+      "employee"
+    ],
+    "employee": {
+      "hire_date": "2024-08-01",
+      "salary": 65000,
+      "job_type": "Warehouse staff",
+      "supervisor_id": 7
+    }
+  }
+]

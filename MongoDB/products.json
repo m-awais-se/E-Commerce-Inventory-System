@@ -1,0 +1,193 @@
+[
+  {
+    "product_id": 1,
+    "name": "Dell Laptop",
+    "description": "Dell Laptop - retail",
+    "unit_price": 150000,
+    "supplier_id": 1,
+    "category": {
+      "category_id": 1,
+      "name": "Electronics"
+    },
+    "kind": "physical",
+    "weight_kg": 1.8,
+    "dimensions": "35x24x2 cm",
+    "reviews": [
+      {
+        "review_id": 1,
+        "customer_id": 1,
+        "rating": 5,
+        "comments": "Fast laptop",
+        "reviewed_on": "2026-11-20"
+      }
+    ]
+  },
+  {
+    "product_id": 2,
+    "name": "Wireless Mouse",
+    "description": "Wireless Mouse - retail",
+    "unit_price": 2500,
+    "supplier_id": 1,
+    "category": {
+      "category_id": 2,
+      "name": "Accessories",
+      "parent_category_id": 1
+    },
+    "kind": "physical",
+    "weight_kg": 0.1,
+    "dimensions": "10x6x4 cm",
+    "reviews": [
+      {
+        "review_id": 2,
+        "customer_id": 1,
+        "rating": 4,
+        "comments": "Comfortable grip",
+        "reviewed_on": "2026-11-20"
+      }
+    ]
+  },
+  {
+    "product_id": 3,
+    "name": "Keyboard",
+    "description": "Keyboard - retail",
+    "unit_price": 5000,
+    "supplier_id": 1,
+    "category": {
+      "category_id": 2,
+      "name": "Accessories",
+      "parent_category_id": 1
+    },
+    "kind": "physical",
+    "weight_kg": 0.6,
+    "dimensions": "44x14x3 cm",
+    "reviews": []
+  },
+  {
+    "product_id": 4,
+    "name": "Monitor",
+    "description": "Monitor - retail",
+    "unit_price": 55000,
+    "supplier_id": 1,
+    "category": {
+      "category_id": 1,
+      "name": "Electronics"
+    },
+    "kind": "physical",
+    "weight_kg": 4,
+    "dimensions": "60x45x18 cm",
+    "reviews": [
+      {
+        "review_id": 3,
+        "customer_id": 2,
+        "rating": 5,
+        "comments": "Sharp display",
+        "reviewed_on": "2026-11-20"
+      }
+    ]
+  },
+  {
+    "product_id": 5,
+    "name": "Desk Lamp",
+    "description": "Desk Lamp - retail",
+    "unit_price": 4000,
+    "supplier_id": 3,
+    "category": {
+      "category_id": 4,
+      "name": "Office"
+    },
+    "kind": "physical",
+    "weight_kg": 0.8,
+    "dimensions": "15x15x40 cm",
+    "reviews": []
+  },
+  {
+    "product_id": 6,
+    "name": "Notebook",
+    "description": "Notebook - retail",
+    "unit_price": 500,
+    "supplier_id": 3,
+    "category": {
+      "category_id": 4,
+      "name": "Office"
+    },
+    "kind": "physical",
+    "weight_kg": 0.2,
+    "dimensions": "21x15x1 cm",
+    "reviews": []
+  },
+  {
+    "product_id": 7,
+    "name": "USB Hub",
+    "description": "USB Hub - retail",
+    "unit_price": 3000,
+    "category": {
+      "category_id": 2,
+      "name": "Accessories",
+      "parent_category_id": 1
+    },
+    "kind": "physical",
+    "weight_kg": 0.09,
+    "dimensions": "9x3x1 cm",
+    "reviews": []
+  },
+  {
+    "product_id": 8,
+    "name": "Java E-Book",
+    "description": "Java E-Book - retail",
+    "unit_price": 1500,
+    "supplier_id": 2,
+    "category": {
+      "category_id": 3,
+      "name": "Books"
+    },
+    "kind": "digital",
+    "download_url": "https://example.com/books/8.pdf",
+    "file_size_mb": 16,
+    "reviews": [
+      {
+        "review_id": 4,
+        "customer_id": 2,
+        "rating": 4,
+        "comments": "Useful examples",
+        "reviewed_on": "2026-11-20"
+      }
+    ]
+  },
+  {
+    "product_id": 9,
+    "name": "SQL E-Book",
+    "description": "SQL E-Book - retail",
+    "unit_price": 2000,
+    "supplier_id": 2,
+    "category": {
+      "category_id": 3,
+      "name": "Books"
+    },
+    "kind": "digital",
+    "download_url": "https://example.com/books/9.pdf",
+    "file_size_mb": 18,
+    "reviews": [
+      {
+        "review_id": 5,
+        "customer_id": 3,
+        "rating": 5,
+        "comments": "Clear SQL lessons",
+        "reviewed_on": "2026-11-20"
+      }
+    ]
+  },
+  {
+    "product_id": 10,
+    "name": "Design E-Book",
+    "description": "Design E-Book - retail",
+    "unit_price": 1800,
+    "category": {
+      "category_id": 3,
+      "name": "Books"
+    },
+    "kind": "digital",
+    "download_url": "https://example.com/books/10.pdf",
+    "file_size_mb": 20,
+    "reviews": []
+  }
+]

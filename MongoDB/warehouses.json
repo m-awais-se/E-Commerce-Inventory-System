@@ -1,0 +1,26 @@
+[
+  {
+    "warehouse_id": 1,
+    "name": "Islamabad Depot",
+    "city": "Islamabad",
+    "addresses": [
+      {
+        "street": "Unit 10, Main Road",
+        "city": "Islamabad",
+        "postal_code": "44000"
+      }
+    ]
+  },
+  {
+    "warehouse_id": 2,
+    "name": "Lahore Depot",
+    "city": "Lahore",
+    "addresses": [
+      {
+        "street": "Unit 11, Main Road",
+        "city": "Lahore",
+        "postal_code": "54000"
+      }
+    ]
+  }
+]

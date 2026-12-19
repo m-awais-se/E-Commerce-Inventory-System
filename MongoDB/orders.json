@@ -1,0 +1,161 @@
+[
+  {
+    "order_id": 1,
+    "customer_id": 1,
+    "order_date": "2026-11-01",
+    "status": "DELIVERED",
+    "invoice": {
+      "invoice_id": 1000,
+      "issued_on": "2026-11-01",
+      "total_amount": 139500
+    },
+    "items": [
+      {
+        "line_no": 1,
+        "product_id": 1,
+        "warehouse_id": 1,
+        "quantity": 1,
+        "unit_price": 135000
+      },
+      {
+        "line_no": 2,
+        "product_id": 2,
+        "warehouse_id": 1,
+        "quantity": 2,
+        "unit_price": 2250
+      }
+    ]
+  },
+  {
+    "order_id": 2,
+    "customer_id": 2,
+    "order_date": "2026-11-02",
+    "status": "DELIVERED",
+    "invoice": {
+      "invoice_id": 1001,
+      "issued_on": "2026-11-02",
+      "total_amount": 56500
+    },
+    "items": [
+      {
+        "line_no": 1,
+        "product_id": 4,
+        "warehouse_id": 2,
+        "quantity": 1,
+        "unit_price": 55000
+      },
+      {
+        "line_no": 2,
+        "product_id": 8,
+        "quantity": 1,
+        "unit_price": 1500
+      }
+    ]
+  },
+  {
+    "order_id": 3,
+    "customer_id": 3,
+    "order_date": "2026-11-03",
+    "status": "DELIVERED",
+    "invoice": {
+      "invoice_id": 1002,
+      "issued_on": "2026-11-03",
+      "total_amount": 12000
+    },
+    "items": [
+      {
+        "line_no": 1,
+        "product_id": 3,
+        "warehouse_id": 1,
+        "quantity": 2,
+        "unit_price": 5000
+      },
+      {
+        "line_no": 2,
+        "product_id": 9,
+        "quantity": 1,
+        "unit_price": 2000
+      }
+    ]
+  },
+  {
+    "order_id": 4,
+    "customer_id": 4,
+    "order_date": "2026-11-04",
+    "status": "DELIVERED",
+    "invoice": {
+      "invoice_id": 1003,
+      "issued_on": "2026-11-04",
+      "total_amount": 154000
+    },
+    "items": [
+      {
+        "line_no": 1,
+        "product_id": 1,
+        "warehouse_id": 2,
+        "quantity": 1,
+        "unit_price": 150000
+      },
+      {
+        "line_no": 2,
+        "product_id": 5,
+        "warehouse_id": 2,
+        "quantity": 1,
+        "unit_price": 4000
+      }
+    ]
+  },
+  {
+    "order_id": 5,
+    "customer_id": 5,
+    "order_date": "2026-11-05",
+    "status": "SHIPPED",
+    "invoice": {
+      "invoice_id": 1004,
+      "issued_on": "2026-11-05",
+      "total_amount": 4500
+    },
+    "items": [
+      {
+        "line_no": 1,
+        "product_id": 6,
+        "warehouse_id": 1,
+        "quantity": 4,
+        "unit_price": 500
+      },
+      {
+        "line_no": 2,
+        "product_id": 2,
+        "warehouse_id": 2,
+        "quantity": 1,
+        "unit_price": 2500
+      }
+    ]
+  },
+  {
+    "order_id": 6,
+    "customer_id": 2,
+    "order_date": "2026-11-06",
+    "status": "PENDING",
+    "invoice": {
+      "invoice_id": 1005,
+      "issued_on": "2026-11-06",
+      "total_amount": 6500
+    },
+    "items": [
+      {
+        "line_no": 1,
+        "product_id": 3,
+        "warehouse_id": 2,
+        "quantity": 1,
+        "unit_price": 5000
+      },
+      {
+        "line_no": 2,
+        "product_id": 8,
+        "quantity": 1,
+        "unit_price": 1500
+      }
+    ]
+  }
+]

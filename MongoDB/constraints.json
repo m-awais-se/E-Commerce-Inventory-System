@@ -1,0 +1,752 @@
+{
+  "users": [
+    {
+      "person_id": {
+        "type": "integer",
+        "constraints": {
+          "required": true,
+          "unique": true,
+          "minValue": 1
+        }
+      },
+      "first_name": {
+        "type": "string",
+        "constraints": {
+          "required": true,
+          "minLength": 1,
+          "maxLength": 50
+        }
+      },
+      "last_name": {
+        "type": "string",
+        "constraints": {
+          "required": true,
+          "minLength": 1,
+          "maxLength": 50
+        }
+      },
+      "email": {
+        "type": "string",
+        "constraints": {
+          "required": true,
+          "unique": true,
+          "minLength": 1,
+          "maxLength": 120
+        }
+      },
+      "date_of_birth": {
+        "type": "string",
+        "constraints": {
+          "required": true,
+          "minLength": 1,
+          "maxLength": 10,
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      },
+      "phones": {
+        "type": "array",
+        "constraints": {
+          "required": true,
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "items": {
+          "type": "string",
+          "constraints": {
+            "required": true,
+            "minLength": 1,
+            "maxLength": 20
+          }
+        }
+      },
+      "roles": {
+        "type": "array",
+        "constraints": {
+          "required": true,
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "items": {
+          "type": "string",
+          "constraints": {
+            "required": true,
+            "enum": [
+              "customer",
+              "employee"
+            ]
+          }
+        }
+      },
+      "customer": {
+        "type": "object",
+        "constraints": {
+          "required": false
+        },
+        "fields": {
+          "loyalty_points": {
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "minValue": 0
+            }
+          },
+          "registered_on": {
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "minLength": 1,
+              "maxLength": 10,
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          }
+        }
+      },
+      "employee": {
+        "type": "object",
+        "constraints": {
+          "required": false
+        },
+        "fields": {
+          "hire_date": {
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "minLength": 1,
+              "maxLength": 10,
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          },
+          "salary": {
+            "type": "number",
+            "constraints": {
+              "required": true,
+              "minValue": 0.01
+            }
+          },
+          "job_type": {
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "minLength": 1,
+              "maxLength": 40
+            }
+          },
+          "supervisor_id": {
+            "type": "integer",
+            "constraints": {
+              "required": false,
+              "minValue": 1
+            }
+          }
+        }
+      },
+      "staff_discount_pct": {
+        "type": "number",
+        "constraints": {
+          "required": false,
+          "minValue": 0,
+          "maxValue": 100
+        }
+      },
+      "addresses": {
+        "type": "array",
+        "constraints": {
+          "required": false,
+          "minItems": 0
+        },
+        "items": {
+          "street": {
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "minLength": 1,
+              "maxLength": 150
+            }
+          },
+          "city": {
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "minLength": 1,
+              "maxLength": 60
+            }
+          },
+          "postal_code": {
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "minLength": 1,
+              "maxLength": 12
+            }
+          }
+        }
+      },
+      "_rules": {
+        "oneOf": [
+          {
+            "properties": {
+              "roles": {
+                "enum": [
+                  [
+                    "customer"
+                  ]
+                ]
+              }
+            },
+            "required": [
+              "customer"
+            ],
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "employee"
+                  ]
+                },
+                {
+                  "required": [
+                    "staff_discount_pct"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "properties": {
+              "roles": {
+                "enum": [
+                  [
+                    "employee"
+                  ]
+                ]
+              }
+            },
+            "required": [
+              "employee"
+            ],
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "customer"
+                  ]
+                },
+                {
+                  "required": [
+                    "staff_discount_pct"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "properties": {
+              "roles": {
+                "minItems": 2
+              }
+            },
+            "required": [
+              "customer",
+              "employee",
+              "staff_discount_pct"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "suppliers": [
+    {
+      "supplier_id": {
+        "type": "integer",
+        "constraints": {
+          "required": true,
+          "unique": true,
+          "minValue": 1
+        }
+      },
+      "name": {
+        "type": "string",
+        "constraints": {
+          "required": true,
+          "minLength": 1,
+          "maxLength": 90
+        }
+      },
+      "contact_email": {
+        "type": "string",
+        "constraints": {
+          "required": true,
+          "unique": true,
+          "minLength": 1,
+          "maxLength": 120
+        }
+      },
+      "addresses": {
+        "type": "array",
+        "constraints": {
+          "required": true,
+          "minItems": 0
+        },
+        "items": {
+          "street": {
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "minLength": 1,
+              "maxLength": 150
+            }
+          },
+          "city": {
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "minLength": 1,
+              "maxLength": 60
+            }
+          },
+          "postal_code": {
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "minLength": 1,
+              "maxLength": 12
+            }
+          }
+        }
+      }
+    }
+  ],
+  "warehouses": [
+    {
+      "warehouse_id": {
+        "type": "integer",
+        "constraints": {
+          "required": true,
+          "unique": true,
+          "minValue": 1
+        }
+      },
+      "name": {
+        "type": "string",
+        "constraints": {
+          "required": true,
+          "minLength": 1,
+          "maxLength": 90
+        }
+      },
+      "city": {
+        "type": "string",
+        "constraints": {
+          "required": true,
+          "minLength": 1,
+          "maxLength": 60
+        }
+      },
+      "addresses": {
+        "type": "array",
+        "constraints": {
+          "required": true,
+          "minItems": 0
+        },
+        "items": {
+          "street": {
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "minLength": 1,
+              "maxLength": 150
+            }
+          },
+          "city": {
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "minLength": 1,
+              "maxLength": 60
+            }
+          },
+          "postal_code": {
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "minLength": 1,
+              "maxLength": 12
+            }
+          }
+        }
+      }
+    }
+  ],
+  "products": [
+    {
+      "product_id": {
+        "type": "integer",
+        "constraints": {
+          "required": true,
+          "unique": true,
+          "minValue": 1
+        }
+      },
+      "name": {
+        "type": "string",
+        "constraints": {
+          "required": true,
+          "minLength": 1,
+          "maxLength": 120
+        }
+      },
+      "description": {
+        "type": "string",
+        "constraints": {
+          "required": false,
+          "minLength": 1,
+          "maxLength": 500
+        }
+      },
+      "unit_price": {
+        "type": "number",
+        "constraints": {
+          "required": true,
+          "minValue": 0.01
+        }
+      },
+      "supplier_id": {
+        "type": "integer",
+        "constraints": {
+          "required": false,
+          "minValue": 1
+        }
+      },
+      "category": {
+        "type": "object",
+        "constraints": {
+          "required": true
+        },
+        "fields": {
+          "category_id": {
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "minValue": 1
+            }
+          },
+          "name": {
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "minLength": 1,
+              "maxLength": 80
+            }
+          },
+          "parent_category_id": {
+            "type": "integer",
+            "constraints": {
+              "required": false,
+              "minValue": 1
+            }
+          }
+        }
+      },
+      "kind": {
+        "type": "string",
+        "constraints": {
+          "required": true,
+          "enum": [
+            "physical",
+            "digital"
+          ]
+        }
+      },
+      "weight_kg": {
+        "type": "number",
+        "constraints": {
+          "required": false,
+          "minValue": 0.001
+        }
+      },
+      "dimensions": {
+        "type": "string",
+        "constraints": {
+          "required": false,
+          "minLength": 1,
+          "maxLength": 60
+        }
+      },
+      "download_url": {
+        "type": "string",
+        "constraints": {
+          "required": false,
+          "minLength": 1,
+          "maxLength": 400
+        }
+      },
+      "file_size_mb": {
+        "type": "number",
+        "constraints": {
+          "required": false,
+          "minValue": 0.01
+        }
+      },
+      "reviews": {
+        "type": "array",
+        "constraints": {
+          "required": true,
+          "minItems": 0
+        },
+        "items": {
+          "review_id": {
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "minValue": 1
+            }
+          },
+          "customer_id": {
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "minValue": 1
+            }
+          },
+          "rating": {
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "minValue": 1,
+              "maxValue": 5
+            }
+          },
+          "comments": {
+            "type": "string",
+            "constraints": {
+              "required": false,
+              "minLength": 1,
+              "maxLength": 500
+            }
+          },
+          "reviewed_on": {
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "minLength": 1,
+              "maxLength": 10,
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          }
+        }
+      },
+      "_rules": {
+        "oneOf": [
+          {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "physical"
+                ]
+              }
+            },
+            "required": [
+              "weight_kg",
+              "dimensions"
+            ],
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "download_url"
+                  ]
+                },
+                {
+                  "required": [
+                    "file_size_mb"
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "digital"
+                ]
+              }
+            },
+            "required": [
+              "download_url",
+              "file_size_mb"
+            ],
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "weight_kg"
+                  ]
+                },
+                {
+                  "required": [
+                    "dimensions"
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "inventory": [
+    {
+      "warehouse_id": {
+        "type": "integer",
+        "constraints": {
+          "required": true,
+          "minValue": 1
+        }
+      },
+      "product_id": {
+        "type": "integer",
+        "constraints": {
+          "required": true,
+          "minValue": 1
+        }
+      },
+      "qty_on_hand": {
+        "type": "integer",
+        "constraints": {
+          "required": true,
+          "minValue": 0
+        }
+      },
+      "reorder_level": {
+        "type": "integer",
+        "constraints": {
+          "required": true,
+          "minValue": 0
+        }
+      },
+      "_rules": {
+        "uniqueTogether": [
+          "warehouse_id",
+          "product_id"
+        ]
+      }
+    }
+  ],
+  "orders": [
+    {
+      "order_id": {
+        "type": "integer",
+        "constraints": {
+          "required": true,
+          "unique": true,
+          "minValue": 1
+        }
+      },
+      "customer_id": {
+        "type": "integer",
+        "constraints": {
+          "required": true,
+          "minValue": 1
+        }
+      },
+      "order_date": {
+        "type": "string",
+        "constraints": {
+          "required": true,
+          "minLength": 1,
+          "maxLength": 10,
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      },
+      "status": {
+        "type": "string",
+        "constraints": {
+          "required": true,
+          "enum": [
+            "PENDING",
+            "SHIPPED",
+            "DELIVERED"
+          ]
+        }
+      },
+      "items": {
+        "type": "array",
+        "constraints": {
+          "required": true,
+          "minItems": 1
+        },
+        "items": {
+          "line_no": {
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "minValue": 1
+            }
+          },
+          "product_id": {
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "minValue": 1
+            }
+          },
+          "warehouse_id": {
+            "type": "integer",
+            "constraints": {
+              "required": false,
+              "minValue": 1
+            }
+          },
+          "quantity": {
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "minValue": 1
+            }
+          },
+          "unit_price": {
+            "type": "number",
+            "constraints": {
+              "required": true,
+              "minValue": 0
+            }
+          }
+        }
+      },
+      "invoice": {
+        "type": "object",
+        "constraints": {
+          "required": true
+        },
+        "fields": {
+          "invoice_id": {
+            "type": "integer",
+            "constraints": {
+              "required": true,
+              "unique": true,
+              "minValue": 1
+            }
+          },
+          "issued_on": {
+            "type": "string",
+            "constraints": {
+              "required": true,
+              "minLength": 1,
+              "maxLength": 10,
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          },
+          "total_amount": {
+            "type": "number",
+            "constraints": {
+              "required": true,
+              "minValue": 0
+            }
+          }
+        }
+      }
+    }
+  ]
+}

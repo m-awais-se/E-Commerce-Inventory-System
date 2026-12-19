@@ -1,0 +1,38 @@
+[
+  {
+    "supplier_id": 1,
+    "name": "Capital Tech",
+    "contact_email": "sales1@example.com",
+    "addresses": [
+      {
+        "street": "Unit 7, Main Road",
+        "city": "Lahore",
+        "postal_code": "54000"
+      }
+    ]
+  },
+  {
+    "supplier_id": 2,
+    "name": "Indus Books",
+    "contact_email": "sales2@example.com",
+    "addresses": [
+      {
+        "street": "Unit 8, Main Road",
+        "city": "Islamabad",
+        "postal_code": "44000"
+      }
+    ]
+  },
+  {
+    "supplier_id": 3,
+    "name": "Pak Office",
+    "contact_email": "sales3@example.com",
+    "addresses": [
+      {
+        "street": "Unit 9, Main Road",
+        "city": "Lahore",
+        "postal_code": "54000"
+      }
+    ]
+  }
+]

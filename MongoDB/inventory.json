@@ -1,0 +1,74 @@
+[
+  {
+    "warehouse_id": 1,
+    "product_id": 1,
+    "qty_on_hand": 2,
+    "reorder_level": 2
+  },
+  {
+    "warehouse_id": 1,
+    "product_id": 2,
+    "qty_on_hand": 8,
+    "reorder_level": 2
+  },
+  {
+    "warehouse_id": 1,
+    "product_id": 3,
+    "qty_on_hand": 6,
+    "reorder_level": 2
+  },
+  {
+    "warehouse_id": 1,
+    "product_id": 4,
+    "qty_on_hand": 6,
+    "reorder_level": 2
+  },
+  {
+    "warehouse_id": 1,
+    "product_id": 5,
+    "qty_on_hand": 12,
+    "reorder_level": 2
+  },
+  {
+    "warehouse_id": 1,
+    "product_id": 6,
+    "qty_on_hand": 16,
+    "reorder_level": 2
+  },
+  {
+    "warehouse_id": 1,
+    "product_id": 7,
+    "qty_on_hand": 1,
+    "reorder_level": 2
+  },
+  {
+    "warehouse_id": 2,
+    "product_id": 1,
+    "qty_on_hand": 5,
+    "reorder_level": 2
+  },
+  {
+    "warehouse_id": 2,
+    "product_id": 2,
+    "qty_on_hand": 7,
+    "reorder_level": 2
+  },
+  {
+    "warehouse_id": 2,
+    "product_id": 3,
+    "qty_on_hand": 8,
+    "reorder_level": 2
+  },
+  {
+    "warehouse_id": 2,
+    "product_id": 4,
+    "qty_on_hand": 2,
+    "reorder_level": 2
+  },
+  {
+    "warehouse_id": 2,
+    "product_id": 5,
+    "qty_on_hand": 6,
+    "reorder_level": 2
+  }
+]
