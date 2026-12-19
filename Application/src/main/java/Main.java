@@ -12,7 +12,8 @@ import org.bson.Document;
 
 public class Main {
   public static void main(String[] args) {
-    java.util.logging.Logger.getLogger("org.mongodb.driver").setLevel(java.util.logging.Level.WARNING);
+    java.util.logging.Logger.getLogger("org.mongodb.driver")
+        .setLevel(java.util.logging.Level.WARNING);
     Application.launch(Stockroom.class, args);
   }
 
@@ -28,6 +29,15 @@ public class Main {
               return t;
             });
     Store store;
+    // One isolated demo session per application launch.
+    DemoDB demo;
+
+    enum Mode {
+      ORACLE,
+      MONGO,
+      DEMO
+    }
+
     int page = -1;
 
     public void start(Stage stage) {
@@ -89,10 +99,11 @@ public class Main {
       var right =
           new VBox(
               16,
-              text("Choose a database", "title"),
-              text("Each database keeps its own records.", "muted"),
-              choice(true, "Oracle", "Relational tables"),
-              choice(false, "MongoDB", "Document collections"));
+              text("Choose a workspace", "title"),
+              text("Use a database or practise with sample data.", "muted"),
+              choice(Mode.ORACLE, "SQL", "Oracle", "Relational tables"),
+              choice(Mode.MONGO, "{}", "MongoDB", "Document collections"),
+              choice(Mode.DEMO, "▶", "Demo Mode", "Offline · resets on restart"));
       right.getStyleClass().add("chooser");
       right.setPrefWidth(420);
       right.setAlignment(Pos.CENTER_LEFT);
@@ -103,20 +114,26 @@ public class Main {
       root.setCenter(new StackPane(panel));
     }
 
-    Button choice(boolean oracle, String title, String subtitle) {
-      var icon = text(oracle ? "SQL" : "{}", "engine");
+    Button choice(Mode mode, String symbol, String title, String subtitle) {
+      var icon = text(symbol, "engine");
       var details = new VBox(4, text(title, "section"), text(subtitle, "muted"));
-      var b = button("", "choiceTile", () -> open(oracle));
+      var b = button("", "choiceTile", () -> open(mode));
       b.setAccessibleText("Open " + title);
       b.setGraphic(row(icon, details, spacer(), text("→", "arrow")));
       b.setMaxWidth(Double.MAX_VALUE);
       return b;
     }
 
-    void open(boolean oracle) {
+    void open(Mode mode) {
       run(
           () -> {
-            Store next = DatabaseConfig.open(oracle);
+            Store next;
+            if (mode == Mode.DEMO) {
+              if (demo == null) demo = new DemoDB();
+              next = demo;
+            } else {
+              next = DatabaseConfig.open(mode == Mode.ORACLE);
+            }
             try {
               next.load();
             } catch (Exception e) {
@@ -170,9 +187,17 @@ public class Main {
       }
       Region space = new Region();
       VBox.setVgrow(space, Priority.ALWAYS);
-      var swap = button("Switch database", "switcher", this::connect);
+      var swap = button("Switch workspace", "switcher", this::connect);
       swap.setMaxWidth(Double.MAX_VALUE);
-      nav.getChildren().addAll(space, text("●   " + store.name() + " connected", "online"), swap);
+      nav.getChildren()
+          .addAll(
+              space,
+              text(
+                  store instanceof DemoDB
+                      ? "●   Demo · temporary"
+                      : "●   " + store.name() + " connected",
+                  "online"),
+              swap);
       root.setLeft(nav);
       var body = new VBox(19);
       body.setPadding(new Insets(28));

@@ -1,0 +1,697 @@
+{
+  "Products": [
+    {
+      "product_id": 1,
+      "name": "Dell Laptop",
+      "description": "Dell Laptop - retail",
+      "unit_price": 150000,
+      "supplier_id": 1,
+      "category": {
+        "category_id": 1,
+        "name": "Electronics"
+      },
+      "kind": "physical",
+      "weight_kg": 1.8,
+      "dimensions": "35x24x2 cm"
+    },
+    {
+      "product_id": 2,
+      "name": "Wireless Mouse",
+      "description": "Wireless Mouse - retail",
+      "unit_price": 2500,
+      "supplier_id": 1,
+      "category": {
+        "category_id": 2,
+        "name": "Accessories",
+        "parent_category_id": 1
+      },
+      "kind": "physical",
+      "weight_kg": 0.1,
+      "dimensions": "10x6x4 cm"
+    },
+    {
+      "product_id": 3,
+      "name": "Keyboard",
+      "description": "Keyboard - retail",
+      "unit_price": 5000,
+      "supplier_id": 1,
+      "category": {
+        "category_id": 2,
+        "name": "Accessories",
+        "parent_category_id": 1
+      },
+      "kind": "physical",
+      "weight_kg": 0.6,
+      "dimensions": "44x14x3 cm"
+    },
+    {
+      "product_id": 4,
+      "name": "Monitor",
+      "description": "Monitor - retail",
+      "unit_price": 55000,
+      "supplier_id": 1,
+      "category": {
+        "category_id": 1,
+        "name": "Electronics"
+      },
+      "kind": "physical",
+      "weight_kg": 4,
+      "dimensions": "60x45x18 cm"
+    },
+    {
+      "product_id": 5,
+      "name": "Desk Lamp",
+      "description": "Desk Lamp - retail",
+      "unit_price": 4000,
+      "supplier_id": 3,
+      "category": {
+        "category_id": 4,
+        "name": "Office"
+      },
+      "kind": "physical",
+      "weight_kg": 0.8,
+      "dimensions": "15x15x40 cm"
+    },
+    {
+      "product_id": 6,
+      "name": "Notebook",
+      "description": "Notebook - retail",
+      "unit_price": 500,
+      "supplier_id": 3,
+      "category": {
+        "category_id": 4,
+        "name": "Office"
+      },
+      "kind": "physical",
+      "weight_kg": 0.2,
+      "dimensions": "21x15x1 cm"
+    },
+    {
+      "product_id": 7,
+      "name": "USB Hub",
+      "description": "USB Hub - retail",
+      "unit_price": 3000,
+      "category": {
+        "category_id": 2,
+        "name": "Accessories",
+        "parent_category_id": 1
+      },
+      "kind": "physical",
+      "weight_kg": 0.09,
+      "dimensions": "9x3x1 cm"
+    },
+    {
+      "product_id": 8,
+      "name": "Java E-Book",
+      "description": "Java E-Book - retail",
+      "unit_price": 1500,
+      "supplier_id": 2,
+      "category": {
+        "category_id": 3,
+        "name": "Books"
+      },
+      "kind": "digital",
+      "download_url": "https://example.com/books/8.pdf",
+      "file_size_mb": 16
+    },
+    {
+      "product_id": 9,
+      "name": "SQL E-Book",
+      "description": "SQL E-Book - retail",
+      "unit_price": 2000,
+      "supplier_id": 2,
+      "category": {
+        "category_id": 3,
+        "name": "Books"
+      },
+      "kind": "digital",
+      "download_url": "https://example.com/books/9.pdf",
+      "file_size_mb": 18
+    },
+    {
+      "product_id": 10,
+      "name": "Design E-Book",
+      "description": "Design E-Book - retail",
+      "unit_price": 1800,
+      "category": {
+        "category_id": 3,
+        "name": "Books"
+      },
+      "kind": "digital",
+      "download_url": "https://example.com/books/10.pdf",
+      "file_size_mb": 20
+    }
+  ],
+  "People": [
+    {
+      "person_id": 1,
+      "first_name": "Ali",
+      "last_name": "Khan",
+      "email": "ali@example.com",
+      "date_of_birth": "1991-01-12",
+      "phones": [
+        "03001234561",
+        "03339876543"
+      ],
+      "roles": [
+        "customer",
+        "employee"
+      ],
+      "customer": {
+        "loyalty_points": 50,
+        "registered_on": "2025-01-01"
+      },
+      "addresses": [
+        {
+          "street": "Unit 1, Main Road",
+          "city": "Lahore",
+          "postal_code": "54000"
+        }
+      ],
+      "employee": {
+        "hire_date": "2024-01-01",
+        "salary": 65000,
+        "job_type": "Sales executive",
+        "supervisor_id": 7
+      },
+      "staff_discount_pct": 10
+    },
+    {
+      "person_id": 2,
+      "first_name": "Sara",
+      "last_name": "Malik",
+      "email": "sara@example.com",
+      "date_of_birth": "1992-02-12",
+      "phones": [
+        "03001234562"
+      ],
+      "roles": [
+        "customer"
+      ],
+      "customer": {
+        "loyalty_points": 100,
+        "registered_on": "2025-01-02"
+      },
+      "addresses": [
+        {
+          "street": "Unit 2, Main Road",
+          "city": "Islamabad",
+          "postal_code": "44000"
+        }
+      ]
+    },
+    {
+      "person_id": 3,
+      "first_name": "Zain",
+      "last_name": "Tariq",
+      "email": "zain@example.com",
+      "date_of_birth": "1993-03-12",
+      "phones": [
+        "03001234563"
+      ],
+      "roles": [
+        "customer"
+      ],
+      "customer": {
+        "loyalty_points": 150,
+        "registered_on": "2025-01-03"
+      },
+      "addresses": [
+        {
+          "street": "Unit 3, Main Road",
+          "city": "Lahore",
+          "postal_code": "54000"
+        }
+      ]
+    },
+    {
+      "person_id": 4,
+      "first_name": "Hina",
+      "last_name": "Noor",
+      "email": "hina@example.com",
+      "date_of_birth": "1994-04-12",
+      "phones": [
+        "03001234564"
+      ],
+      "roles": [
+        "customer"
+      ],
+      "customer": {
+        "loyalty_points": 200,
+        "registered_on": "2025-01-04"
+      },
+      "addresses": [
+        {
+          "street": "Unit 4, Main Road",
+          "city": "Islamabad",
+          "postal_code": "44000"
+        }
+      ]
+    },
+    {
+      "person_id": 5,
+      "first_name": "Bilal",
+      "last_name": "Shah",
+      "email": "bilal@example.com",
+      "date_of_birth": "1995-05-12",
+      "phones": [
+        "03001234565"
+      ],
+      "roles": [
+        "customer"
+      ],
+      "customer": {
+        "loyalty_points": 250,
+        "registered_on": "2025-01-05"
+      },
+      "addresses": [
+        {
+          "street": "Unit 5, Main Road",
+          "city": "Lahore",
+          "postal_code": "54000"
+        }
+      ]
+    },
+    {
+      "person_id": 6,
+      "first_name": "Ayesha",
+      "last_name": "Raza",
+      "email": "ayesha@example.com",
+      "date_of_birth": "1996-06-12",
+      "phones": [
+        "03001234566"
+      ],
+      "roles": [
+        "customer"
+      ],
+      "customer": {
+        "loyalty_points": 300,
+        "registered_on": "2025-01-06"
+      },
+      "addresses": [
+        {
+          "street": "Unit 6, Main Road",
+          "city": "Islamabad",
+          "postal_code": "44000"
+        }
+      ]
+    },
+    {
+      "person_id": 7,
+      "first_name": "Usman",
+      "last_name": "Ali",
+      "email": "usman@example.com",
+      "date_of_birth": "1997-07-12",
+      "phones": [
+        "03001234567"
+      ],
+      "roles": [
+        "employee"
+      ],
+      "employee": {
+        "hire_date": "2024-07-01",
+        "salary": 120000,
+        "job_type": "Manager"
+      }
+    },
+    {
+      "person_id": 8,
+      "first_name": "Maha",
+      "last_name": "Ahmed",
+      "email": "maha@example.com",
+      "date_of_birth": "1998-08-12",
+      "phones": [
+        "03001234568"
+      ],
+      "roles": [
+        "employee"
+      ],
+      "employee": {
+        "hire_date": "2024-08-01",
+        "salary": 65000,
+        "job_type": "Warehouse staff",
+        "supervisor_id": 7
+      }
+    }
+  ],
+  "Orders": [
+    {
+      "order_id": 6,
+      "customer_id": 2,
+      "order_date": "2026-11-06",
+      "status": "PENDING",
+      "invoice": {
+        "invoice_id": 6,
+        "issued_on": "2026-11-06",
+        "total_amount": 6500
+      },
+      "items": [
+        {
+          "line_no": 1,
+          "product_id": 3,
+          "warehouse_id": 2,
+          "quantity": 1,
+          "unit_price": 5000
+        },
+        {
+          "line_no": 2,
+          "product_id": 8,
+          "quantity": 1,
+          "unit_price": 1500
+        }
+      ]
+    },
+    {
+      "order_id": 5,
+      "customer_id": 5,
+      "order_date": "2026-11-05",
+      "status": "SHIPPED",
+      "invoice": {
+        "invoice_id": 5,
+        "issued_on": "2026-11-05",
+        "total_amount": 4500
+      },
+      "items": [
+        {
+          "line_no": 1,
+          "product_id": 6,
+          "warehouse_id": 1,
+          "quantity": 4,
+          "unit_price": 500
+        },
+        {
+          "line_no": 2,
+          "product_id": 2,
+          "warehouse_id": 2,
+          "quantity": 1,
+          "unit_price": 2500
+        }
+      ]
+    },
+    {
+      "order_id": 4,
+      "customer_id": 4,
+      "order_date": "2026-11-04",
+      "status": "DELIVERED",
+      "invoice": {
+        "invoice_id": 4,
+        "issued_on": "2026-11-04",
+        "total_amount": 154000
+      },
+      "items": [
+        {
+          "line_no": 1,
+          "product_id": 1,
+          "warehouse_id": 2,
+          "quantity": 1,
+          "unit_price": 150000
+        },
+        {
+          "line_no": 2,
+          "product_id": 5,
+          "warehouse_id": 2,
+          "quantity": 1,
+          "unit_price": 4000
+        }
+      ]
+    },
+    {
+      "order_id": 3,
+      "customer_id": 3,
+      "order_date": "2026-11-03",
+      "status": "DELIVERED",
+      "invoice": {
+        "invoice_id": 3,
+        "issued_on": "2026-11-03",
+        "total_amount": 12000
+      },
+      "items": [
+        {
+          "line_no": 1,
+          "product_id": 3,
+          "warehouse_id": 1,
+          "quantity": 2,
+          "unit_price": 5000
+        },
+        {
+          "line_no": 2,
+          "product_id": 9,
+          "quantity": 1,
+          "unit_price": 2000
+        }
+      ]
+    },
+    {
+      "order_id": 2,
+      "customer_id": 2,
+      "order_date": "2026-11-02",
+      "status": "DELIVERED",
+      "invoice": {
+        "invoice_id": 2,
+        "issued_on": "2026-11-02",
+        "total_amount": 56500
+      },
+      "items": [
+        {
+          "line_no": 1,
+          "product_id": 4,
+          "warehouse_id": 2,
+          "quantity": 1,
+          "unit_price": 55000
+        },
+        {
+          "line_no": 2,
+          "product_id": 8,
+          "quantity": 1,
+          "unit_price": 1500
+        }
+      ]
+    },
+    {
+      "order_id": 1,
+      "customer_id": 1,
+      "order_date": "2026-11-01",
+      "status": "DELIVERED",
+      "invoice": {
+        "invoice_id": 1,
+        "issued_on": "2026-11-01",
+        "total_amount": 139500
+      },
+      "items": [
+        {
+          "line_no": 1,
+          "product_id": 1,
+          "warehouse_id": 1,
+          "quantity": 1,
+          "unit_price": 135000
+        },
+        {
+          "line_no": 2,
+          "product_id": 2,
+          "warehouse_id": 1,
+          "quantity": 2,
+          "unit_price": 2250
+        }
+      ]
+    }
+  ],
+  "Inventory": [
+    {
+      "warehouse_id": 1,
+      "product_id": 1,
+      "qty_on_hand": 2,
+      "reorder_level": 2
+    },
+    {
+      "warehouse_id": 1,
+      "product_id": 2,
+      "qty_on_hand": 8,
+      "reorder_level": 2
+    },
+    {
+      "warehouse_id": 1,
+      "product_id": 3,
+      "qty_on_hand": 6,
+      "reorder_level": 2
+    },
+    {
+      "warehouse_id": 1,
+      "product_id": 4,
+      "qty_on_hand": 6,
+      "reorder_level": 2
+    },
+    {
+      "warehouse_id": 1,
+      "product_id": 5,
+      "qty_on_hand": 12,
+      "reorder_level": 2
+    },
+    {
+      "warehouse_id": 1,
+      "product_id": 6,
+      "qty_on_hand": 16,
+      "reorder_level": 2
+    },
+    {
+      "warehouse_id": 1,
+      "product_id": 7,
+      "qty_on_hand": 1,
+      "reorder_level": 2
+    },
+    {
+      "warehouse_id": 2,
+      "product_id": 1,
+      "qty_on_hand": 5,
+      "reorder_level": 2
+    },
+    {
+      "warehouse_id": 2,
+      "product_id": 2,
+      "qty_on_hand": 7,
+      "reorder_level": 2
+    },
+    {
+      "warehouse_id": 2,
+      "product_id": 3,
+      "qty_on_hand": 8,
+      "reorder_level": 2
+    },
+    {
+      "warehouse_id": 2,
+      "product_id": 4,
+      "qty_on_hand": 2,
+      "reorder_level": 2
+    },
+    {
+      "warehouse_id": 2,
+      "product_id": 5,
+      "qty_on_hand": 6,
+      "reorder_level": 2
+    }
+  ],
+  "Categories": [
+    {
+      "category_id": 1,
+      "name": "Electronics"
+    },
+    {
+      "category_id": 2,
+      "name": "Accessories",
+      "parent_category_id": 1
+    },
+    {
+      "category_id": 4,
+      "name": "Office"
+    },
+    {
+      "category_id": 3,
+      "name": "Books"
+    }
+  ],
+  "Suppliers": [
+    {
+      "supplier_id": 1,
+      "name": "Capital Tech",
+      "contact_email": "sales1@example.com",
+      "addresses": [
+        {
+          "street": "Unit 7, Main Road",
+          "city": "Lahore",
+          "postal_code": "54000"
+        }
+      ]
+    },
+    {
+      "supplier_id": 2,
+      "name": "Indus Books",
+      "contact_email": "sales2@example.com",
+      "addresses": [
+        {
+          "street": "Unit 8, Main Road",
+          "city": "Islamabad",
+          "postal_code": "44000"
+        }
+      ]
+    },
+    {
+      "supplier_id": 3,
+      "name": "Pak Office",
+      "contact_email": "sales3@example.com",
+      "addresses": [
+        {
+          "street": "Unit 9, Main Road",
+          "city": "Lahore",
+          "postal_code": "54000"
+        }
+      ]
+    }
+  ],
+  "Warehouses": [
+    {
+      "warehouse_id": 1,
+      "name": "Islamabad Depot",
+      "city": "Islamabad",
+      "addresses": [
+        {
+          "street": "Unit 10, Main Road",
+          "city": "Islamabad",
+          "postal_code": "44000"
+        }
+      ]
+    },
+    {
+      "warehouse_id": 2,
+      "name": "Lahore Depot",
+      "city": "Lahore",
+      "addresses": [
+        {
+          "street": "Unit 11, Main Road",
+          "city": "Lahore",
+          "postal_code": "54000"
+        }
+      ]
+    }
+  ],
+  "Reviews": [
+    {
+      "review_id": 1,
+      "customer_id": 1,
+      "rating": 5,
+      "comments": "Fast laptop",
+      "reviewed_on": "2026-11-20",
+      "product_id": 1
+    },
+    {
+      "review_id": 2,
+      "customer_id": 1,
+      "rating": 4,
+      "comments": "Comfortable grip",
+      "reviewed_on": "2026-11-20",
+      "product_id": 2
+    },
+    {
+      "review_id": 3,
+      "customer_id": 2,
+      "rating": 5,
+      "comments": "Sharp display",
+      "reviewed_on": "2026-11-20",
+      "product_id": 4
+    },
+    {
+      "review_id": 4,
+      "customer_id": 2,
+      "rating": 4,
+      "comments": "Useful examples",
+      "reviewed_on": "2026-11-20",
+      "product_id": 8
+    },
+    {
+      "review_id": 5,
+      "customer_id": 3,
+      "rating": 5,
+      "comments": "Clear SQL lessons",
+      "reviewed_on": "2026-11-20",
+      "product_id": 9
+    }
+  ]
+}
