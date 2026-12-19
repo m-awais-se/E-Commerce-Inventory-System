@@ -1,0 +1,8 @@
+# Copy to database.properties beside pom.xml. Never commit the copy.
+# UTF-8. For a literal backslash in a value, type two backslashes.
+# ORACLE_PASSWORD in the environment overrides oracle.password.
+oracle.url=jdbc:oracle:thin:@//localhost:1521/XEPDB1
+oracle.username=ecommerce
+oracle.password=
+mongodb.uri=mongodb://127.0.0.1:27017/?serverSelectionTimeoutMS=4500
+mongodb.database=ecommerce_lab
